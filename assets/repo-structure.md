@@ -1,3 +1,4 @@
+```
 ai-engineering-playbook/
 ├── README.md                 # 🧭 Master Navigation & Quick Links
 ├── Makefile                  # ⚙️ Single entry point for all automation
@@ -79,3 +80,4 @@ ai-engineering-playbook/
     ├── architecture/
     ├── screenshots/
     ── sample-outputs/
+```
